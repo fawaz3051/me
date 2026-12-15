@@ -1,0 +1,6 @@
+{
+  "name": "الزعيم — تطبيق الهلال",
+  "description": "تطبيق ويب عربي قابل للتثبيت لمتابعة نادي الهلال السعودي: العد التنازلي للمباريات، المواعيد، الترتيب، الهدافين، النادي، والأخبار.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

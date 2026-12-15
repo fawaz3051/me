@@ -1,0 +1,13 @@
+{
+	"appId": "com.alzaeem.hilal",
+	"appName": "الزعيم",
+	"webDir": "dist",
+	"ios": {
+		"contentInset": "always",
+		"backgroundColor": "#050b1f"
+	},
+	"server": {
+		"androidScheme": "https"
+	},
+	"packageClassList": []
+}

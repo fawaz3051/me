@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>الزعيم | تطبيق الهلال</title>
+<meta name="claude:search" content="تطبيق ويب عربي فاخر لمتابعة نادي الهلال السعودي: عد تنازلي للمباراة القادمة، المواعيد، ترتيب دوري روشن ودوري أبطال آسيا للنخبة وكأس الملك، والأخبار. تبويبات سفلية مثل تطبيقات الجوال، بتصميم أزرق وذهبي.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#050b1f">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);
+--bg:#050b1f;--bg2:#0a1a4a;--card:rgba(255,255,255,.06);--line:rgba(212,175,55,.28);--tx:#f4f6ff;--mut:#9fb0e0;--gold:#d4af37;--gold2:#f3dc8a;--nav:rgba(5,11,31,.92);--hl:rgba(29,79,216,.35)}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#eef2ff;--bg2:#dbe4ff;--card:rgba(255,255,255,.9);--line:rgba(160,120,10,.35);--tx:#0b1b4d;--mut:#4a5b8f;--gold:#a8821a;--gold2:#7a5d0c;--nav:rgba(238,242,255,.94);--hl:rgba(29,79,216,.14)}}
+:root[data-theme="dark"]{--bg:#050b1f;--bg2:#0a1a4a;--card:rgba(255,255,255,.06);--line:rgba(212,175,55,.28);--tx:#f4f6ff;--mut:#9fb0e0;--gold:#d4af37;--gold2:#f3dc8a;--nav:rgba(5,11,31,.92);--hl:rgba(29,79,216,.35)}
+:root[data-theme="light"]{--bg:#eef2ff;--bg2:#dbe4ff;--card:rgba(255,255,255,.9);--line:rgba(160,120,10,.35);--tx:#0b1b4d;--mut:#4a5b8f;--gold:#a8821a;--gold2:#7a5d0c;--nav:rgba(238,242,255,.94);--hl:rgba(29,79,216,.14)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;min-height:100%;font-family:'Cairo','Segoe UI',Tahoma,sans-serif;color:var(--tx);background:radial-gradient(1000px 520px at 50% -8%,var(--bg2),var(--bg)) no-repeat;background-color:var(--bg);padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.wrap{max-width:720px;margin:0 auto;padding:14px 16px}
+header{display:flex;align-items:center;gap:12px;padding:6px 0 14px}
+.crest{width:42px;height:42px;border-radius:50%;background:linear-gradient(145deg,var(--gold2),var(--gold));display:grid;place-items:center;font-weight:800;color:#0a1a4a;font-size:20px;box-shadow:0 0 22px rgba(212,175,55,.4)}
+h1{font-size:20px;margin:0}h1 small{display:block;font-size:11px;color:var(--mut);font-weight:400}
+.view{display:none;animation:f .25s}.view.on{display:block}@keyframes f{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+.hero{border:1px solid var(--line);border-radius:24px;padding:24px 16px;text-align:center;background:linear-gradient(160deg,rgba(29,79,216,.35),rgba(5,11,31,.15));box-shadow:0 18px 50px rgba(0,0,0,.3)}
+.tag{display:inline-block;font-size:12px;color:var(--gold2);border:1px solid var(--line);padding:3px 12px;border-radius:99px;margin-bottom:12px}
+.vs{display:flex;align-items:center;justify-content:center;gap:clamp(12px,6vw,40px);margin:6px 0 12px}
+.team{font-size:clamp(20px,6vw,28px);font-weight:800}.vs b{color:var(--gold)}
+.info{color:var(--mut);font-size:13px;margin-bottom:14px}
+.cd{display:flex;justify-content:center;gap:8px;direction:ltr}
+.cd div{min-width:64px;padding:8px 4px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.cd span{display:block;font-size:26px;font-weight:800;color:var(--gold2);font-variant-numeric:tabular-nums}.cd small{font-size:11px;color:var(--mut)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}
+.stat{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:12px 4px;text-align:center}
+.stat b{display:block;font-size:22px;color:var(--gold2)}.stat small{color:var(--mut);font-size:12px}
+h2{font-size:17px;margin:22px 0 10px;display:flex;align-items:center;gap:8px}
+h2::before{content:"";width:5px;height:18px;border-radius:3px;background:linear-gradient(var(--gold2),var(--gold))}
+.list{display:grid;gap:9px}
+.m{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 14px;border-radius:16px;border:1px solid var(--line);background:var(--card)}
+.m .t{font-weight:600}.m .s{color:var(--mut);font-size:12px}.m .d{color:var(--mut);font-size:12px;text-align:left;white-space:nowrap}
+.c{font-size:11px;color:var(--gold2);border:1px solid var(--line);padding:2px 8px;border-radius:99px;white-space:nowrap}
+.res{font-weight:800;font-size:17px;direction:ltr;color:var(--gold2)}
+.seg{display:flex;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;margin-bottom:12px}
+.seg button{flex:1;border:0;background:none;color:var(--mut);font:600 13px Cairo,sans-serif;padding:9px 4px;border-radius:10px;cursor:pointer}
+.seg button.on{background:linear-gradient(145deg,var(--gold2),var(--gold));color:#0a1a4a}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:420px}
+th,td{padding:9px 6px;text-align:center;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:600;font-size:12px}
+td.n{text-align:right;font-weight:600;white-space:nowrap}tr.me{background:var(--hl)}tr.me td{color:var(--gold2);font-weight:800}
+tr.q td:first-child{box-shadow:inset -3px 0 var(--gold)}
+.note{color:var(--mut);font-size:13px;margin:8px 2px}
+.steps{display:grid;gap:8px}.st{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card)}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--mut);flex:none}.st.done .dot{background:var(--gold)}.st.now .dot{background:var(--gold2);box-shadow:0 0 12px var(--gold)}
+.news{display:grid;gap:12px}.nw{padding:15px;border-radius:18px;border:1px solid var(--line);background:var(--card)}
+.nw h3{margin:0 0 6px;font-size:15px;line-height:1.7}.nw p{margin:0 0 8px;color:var(--mut);font-size:13px;line-height:1.9}.nw small{color:var(--gold2);font-size:11px}
+footer{margin-top:22px;text-align:center;color:var(--mut);font-size:11px;line-height:1.9}
+nav{position:fixed;inset:auto 0 0;z-index:20;background:var(--nav);backdrop-filter:blur(14px);border-top:1px solid var(--line);display:flex;justify-content:center;padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px))}
+nav div{display:flex;width:100%;max-width:720px}
+nav button{flex:1;border:0;background:none;color:var(--mut);font:600 11px Cairo,sans-serif;display:grid;gap:2px;justify-items:center;padding:4px;cursor:pointer}
+nav button svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}nav button{font-size:12px;border-radius:12px}nav button.on{color:var(--gold2)}nav button.on{background:var(--hl)}
+@media(max-width:420px){.cd div{min-width:56px}.cd span{font-size:22px}}
+
+.team{display:grid;justify-items:center;gap:8px}
+.cr{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:26px;background:var(--card);border:1px solid var(--line);color:var(--gold2)}
+.cr.me{background:linear-gradient(145deg,#f3dc8a,#d4af37);color:#0a1a4a;box-shadow:0 0 22px rgba(212,175,55,.4)}
+.rl{color:var(--gold2);font-size:12px}.past{opacity:.5}
+tr.r td:first-child{box-shadow:inset -3px 0 #e5484d}.lg{min-width:0}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.crest,.seg button.on{background:linear-gradient(145deg,#f3dc8a,#d4af37);color:#0a1a4a}
+.m .d{white-space:normal;max-width:58%}.m>div:first-child{min-width:0}
+.acts{display:flex;gap:6px;flex-wrap:wrap;margin:6px 4px 0;justify-content:flex-end}
+.bt{border:1px solid var(--line);background:var(--card);color:var(--gold2);font:600 12px Cairo,sans-serif;padding:6px 12px;border-radius:99px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.bt.on,.bt.full{background:linear-gradient(145deg,#f3dc8a,#d4af37);color:#0a1a4a}
+.bt svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.bt:disabled{opacity:.4;cursor:default}.bt:active,nav button:active{transform:scale(.96)}
+#toast{position:fixed;inset-inline:16px;bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:40;max-width:688px;margin:0 auto;padding:12px 14px;border-radius:14px;background:var(--nav);border:1px solid var(--gold);color:var(--tx);font-size:14px;line-height:1.8;backdrop-filter:blur(14px);display:none}#toast.on{display:block}
+.fxw{border:1px solid var(--line);border-radius:16px;background:var(--card)}.fxw .m{border:0;background:none}.fxw .d{white-space:nowrap;max-width:none}.fxw .acts{margin:0;padding:0 12px 12px;justify-content:flex-start}.fxw .c{display:none}
+.rc{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.rh{display:flex;justify-content:space-between;font-size:14px;color:var(--gold2)}
+.rb{display:grid;grid-template-columns:30px 1fr 78px 1fr 30px;align-items:center;gap:6px;font-size:12px;color:var(--mut);text-align:center}.rb b{color:var(--tx);font-size:14px}
+.rt{height:8px;border-radius:99px;background:var(--hl);display:flex;overflow:hidden}.rt.h{justify-content:flex-end}
+.rt i{display:block;height:100%;border-radius:99px;background:linear-gradient(145deg,#f3dc8a,#d4af37)}.rt i.o{background:var(--mut);opacity:.7}
+.pd{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}.pl{display:flex;align-items:center;justify-content:space-between}
+.sp{display:flex;align-items:center;gap:12px}.sp b{font-size:24px;min-width:24px;text-align:center;color:var(--gold2)}
+.sp .bt{width:38px;height:38px;justify-content:center;font-size:20px;padding:0}
+.pf{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;color:var(--mut);flex-wrap:wrap}
+.mt{display:flex;align-items:center;gap:12px;min-width:0}
+.mc{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);color:var(--gold2);display:grid;place-items:center;font-size:19px;font-weight:800;flex:none}
+.mc.o{border:0;color:#fff}.mc.w{background:#1a8f4c}.mc.d{background:#6b7599}.mc.l{background:#d6403f}
+:root{--stk:#0b1534}:root[data-theme="light"]{--stk:#f3f6ff}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--stk:#f3f6ff}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header><div class="crest">ه</div><h1>الزعيم<small>تطبيق الهلال · أخبار ومواعيد وترتيب</small></h1><button id="th" aria-label="تبديل الوضع" style="margin-inline-start:auto;border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:50%;width:38px;height:38px;cursor:pointer;display:grid;place-items:center"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 000 16z" fill="currentColor"/></svg></button></header>
+
+<section class="view on" id="v0">
+ <div class="hero">
+  <span class="tag" id="hTag"></span>
+  <div class="vs"><div class="team"><span class="cr" id="hAc"></span><span id="hA"></span></div><b>VS</b><div class="team"><span class="cr" id="hBc"></span><span id="hB"></span></div></div>
+  <div class="info" id="hInfo"></div><div class="info" id="hTv" style="margin:-8px 0 14px"></div>
+  <div class="cd" id="cd"><div><span id="d">00</span><small>يوم</small></div><div><span id="h">00</span><small>ساعة</small></div><div><span id="mi">00</span><small>دقيقة</small></div><div><span id="s">00</span><small>ثانية</small></div></div>
+ </div>
+ <div class="stats">
+  <div class="stat"><b id="sR">1</b><small>ترتيب روشن</small></div><div class="stat"><b id="sP">37</b><small>نقطة</small></div>
+  <div class="stat"><b id="sA">3</b><small>ترتيب آسيا</small></div><div class="stat"><b>حامل</b><small>كأس الملك</small></div>
+ </div>
+ <h2>توقّعك للمباراة</h2><div id="pr"></div><h2>سباق الصدارة</h2><div id="rc"></div><h2>أرقام الزعيم</h2><div class="stats" style="margin-top:0" id="nm"></div>
+ <h2>حالة الموسم</h2><div class="list" id="ins"></div>
+ <h2>آخر النتائج</h2><div class="list" id="last"></div>
+ <h2>أين أشاهد؟</h2><div class="list" id="tv"></div>
+ <h2>الهدافون</h2><div class="list" id="sc"></div>
+</section>
+
+<section class="view" id="v1">
+ <h2>المباريات القادمة</h2><div class="acts" style="justify-content:flex-start;margin:0 0 12px"><button class="bt full" id="all"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg> أضف كل المباريات للتقويم</button></div><div class="list" id="fx"></div>
+ <p class="note">تنبيه التقويم (قبل ساعة وقبل 15 دقيقة) يوصلك حتى لو أغلقت الصفحة. زر «نبّهني» يعمل والصفحة مفتوحة فقط. المباريات بدون موعد مؤكد تُضاف بعد إعلانه.</p>
+ <p class="note">الأدوار الإقصائية تُحدَّد بعد التأهل، ومباريات أبطال آسيا المتبقية هي الجولتان 7 و8.</p>
+</section>
+
+<section class="view" id="v2">
+ <div class="seg" id="seg"><button class="on" data-t="0">دوري روشن</button><button data-t="1">أبطال آسيا للنخبة</button><button data-t="2">كأس الملك</button></div>
+ <div id="t0"></div><div id="t1" hidden></div><div id="t2" hidden></div>
+</section>
+
+<section class="view" id="v4">
+ <div class="seg" id="seg2"><button class="on" data-t="0">روشن</button><button data-t="1">آسيا</button><button data-t="2">كأس الملك</button><button data-t="3">الهلال</button></div>
+ <div id="s0"></div><div id="s1" hidden></div><div id="s2" hidden></div><div id="s3" hidden></div>
+</section>
+
+<section class="view" id="v5">
+ <div class="seg" id="seg3"><button class="on" data-t="0">الانتقالات</button><button data-t="1">النادي</button><button data-t="2">اللاعبون</button><button data-t="3">الغيابات</button></div>
+ <div id="c0"></div><div id="c1" hidden></div><div id="c2" hidden></div><div id="c3" hidden></div>
+</section>
+
+<section class="view" id="v3">
+ <h2>آخر الأخبار</h2>
+ <div class="news">
+  <article class="nw"><h3>سامرفيل يغيب أسابيع بإصابة عضلية</h3><p>أعلن النادي إصابة الجناح الهولندي في العضلة الخلفية بعد مباراة الاتفاق، وقد يعود أمام الرياض في المباراة المؤجلة يوم 21 ديسمبر.</p><small>إرم نيوز · 30 نوفمبر</small></article>
+  <article class="nw"><h3>سوق يناير: تحركات محدودة للزعيم</h3><p>تفيد تقارير بأن الهلال سيركز على تدعيم قلب الدفاع والهجوم، مع الاحتفاظ بأجانبه الثمانية وتأجيل أي تغيير كبير إلى الصيف.</p><small>365Scores · ديسمبر</small></article>
+  <article class="nw"><h3>ميتي للإعارة وبوابري قيد التقييم</h3><p>تدرس إدارة الهلال إعارة محمد قادر ميتي، وتبحث وضع سايمون بوابري دون تفريط إلا مع عرض مالي مغرٍ.</p><small>365Scores · 14 ديسمبر</small></article>
+  <article class="nw"><h3>التسجيل الشتوي يبدأ 3 يناير</h3><p>حددت لجنة الاحتراف نافذة الانتقالات الشتوية من 3 إلى 31 يناير 2027.</p><small>اتحاد القدم</small></article>
+  <article class="nw"><h3>الهلال يخطف العين 1-0 في آسيا</h3><p>سجل واتكينز في الدقيقة 88 هدف الفوز على المملكة أرينا، ليرفع الهلال رصيده إلى 13 نقطة ويتقاسم المركز الثاني مع العين خلف القادسية.</p><small>فيتو · 8 ديسمبر</small></article>
+  <article class="nw"><h3>تعثر بتعادل 2-2 أمام الخلود</h3><p>أنهى الهلال الجولة 15 بالتعادل وسط جدل تحكيمي واسع، وأضاع فرصة الانفراد بالصدارة.</p><small>كورة · 11 ديسمبر</small></article>
+  <article class="nw"><h3>صدارة مشتركة مع النصر</h3><p>للهلال 37 نقطة من 14 مباراة، وهو رصيد النصر نفسه بمباراة إضافية، ويتقدم الزعيم بفارق الأهداف.</p><small>النهار · 12 ديسمبر</small></article>
+  <article class="nw"><h3>أبها ضيف متعثر</h3><p>يستقبل الهلال صاحب المركز الأخير الذي لم يحقق أي فوز هذا الموسم، بفارق 32 نقطة بين الفريقين.</p><small>آجل · 15 ديسمبر</small></article>
+  <article class="nw"><h3>تعديل مواعيد 20 مباراة في روشن</h3><p>قدّمت الرابطة موعد لقاء الهلال وأبها ساعة ونصف، وشملت التعديلات كلاسيكو الأهلي والهلال في 22 يناير.</p><small>المشهد · 15 ديسمبر</small></article>
+  <article class="nw"><h3>كأس الملك: مواجهة الحزم في يناير</h3><p>أُجّل دور الـ16 إلى 11 و12 يناير بعد تأجيل كأس آسيا 2027، ويلعب الهلال حامل اللقب أمام الحزم.</p><small>سبق · نوفمبر</small></article>
+ </div>
+</section>
+<footer>البيانات لقطة بتاريخ 15 ديسمبر 2026 من مصادر صحفية وقد تتغير المواعيد.<br>تأكد من الموعد عبر حسابات النادي والرابطة ومنصة ثمانية.<br>للتثبيت على الجوال: افتح قائمة المتصفح واختر «إضافة إلى الشاشة الرئيسية».</footer>
+</main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<nav aria-label="التنقل"><div>
+ <button class="on" data-v="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg>الرئيسية</button>
+ <button data-v="1"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>المباريات</button>
+ <button data-v="2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 01-10 0zM7 6H4a3 3 0 003 4M17 6h3a3 3 0 01-3 4M12 14v4M8 21h8"/></svg>الترتيب</button>
+ <button data-v="4"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8l3.5 2.5-1.3 4h-4.4l-1.3-4zM12 3v5M20 9.5l-4.5 1M17.5 19l-3.3-4.5M6.5 19l3.3-4.5M4 9.5l4.5 1"/></svg>الهدافون</button>
+ <button data-v="5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>النادي</button>
+ <button data-v="3"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>الأخبار</button>
+</div></nav>
+
+<script>
+(function(){
+var FX=[
+ {a:"الهلال",b:"أبها",c:"روشن · ج16",v:"المملكة أرينا",ts:"2026-12-17T19:00:00+03:00",lab:"الخميس 17 ديسمبر",tm:"7:00 م"},
+ {a:"الهلال",b:"الرياض",c:"روشن · مؤجلة",v:"",lab:"الاثنين 21 ديسمبر",tm:"الموعد يُعلن"},
+ {a:"الهلال",b:"الحزم",c:"كأس الملك · 16",v:"المملكة أرينا",ts:"2027-01-11T20:00:00+03:00",lab:"الاثنين 11 يناير",tm:"8:00 م"},
+ {a:"الأهلي",b:"الهلال",c:"روشن · كلاسيكو",v:"",lab:"الجمعة 22 يناير",tm:"الموعد يُعلن"},
+ {a:"الوصل",b:"الهلال",c:"أبطال آسيا · ج7",v:"زعبيل",ts:"2027-02-09T20:00:00+03:00",lab:"الثلاثاء 9 فبراير",tm:"8:00 م"},
+ {a:"الهلال",b:"باختاكور",c:"أبطال آسيا · ج8",v:"المملكة أرينا",ts:"2027-02-15T22:15:00+03:00",lab:"الاثنين 15 فبراير",tm:"10:15 م"},
+ {a:"الهلال",b:"النصر",c:"روشن · ج34",v:"المملكة أرينا",lab:"السبت 29 مايو",tm:""}];
+var LAST=[["الخلود","الهلال","2-2","روشن · 11 ديسمبر"],["الهلال","العين","1-0","أبطال آسيا · 7 ديسمبر"],["الهلال","الفتح","2-0","روشن · 29 أكتوبر"]];
+var LG=[["الهلال",14,12,1,1,40,12,37],["النصر",15,12,1,2,33,15,37],["القادسية",15,11,1,3,36,14,34],["الأهلي",15,10,1,4,37,23,31],["الاتحاد",14,8,5,1,25,14,29],["نيوم",15,7,2,6,19,14,23],["الاتفاق",15,6,4,5,21,22,22],["الشباب",14,5,5,4,23,17,20],["الخلود",15,5,5,5,25,31,20],["الدرعية",15,4,5,6,13,19,17],["الخليج",15,3,7,5,18,26,16],["الفيحاء",15,3,6,6,20,24,15],["الفيصلي",15,3,5,7,19,29,14],["الحزم",15,3,4,8,21,25,13],["الرياض",14,3,4,7,13,32,13],["التعاون",15,1,6,8,9,24,9],["الفتح",15,2,3,10,13,30,9],["أبها",15,0,5,10,9,23,5]];
+var AC=[["القادسية",14],["العين",13],["الهلال",13],["استقلال",11],["الوصل",9],["النصر",9],["شباب الأهلي",9],["الأهلي",8],["الشمال",8],["الاتحاد",7],["نفيتشي",6],["القوة الجوية",6],["السد",5],["باختاكور",5],["تراكتور",2],["الغرافة",0]];
+var SC=[["إيفان توني · الأهلي","19 هدفًا"],["أولي واتكينز · الهلال","10 أهداف و6 تمريرات"],["دومينغيز · الخلود","10 أهداف"],["النصيري · الاتحاد","10 أهداف"]];
+var CUP=[["دور الـ32","فوز 2-0 على الرائد","done"],["دور الـ16","الهلال × الحزم · 11 يناير 2027","now"],["ربع النهائي","1 و2 فبراير 2027","" ],["نصف النهائي","4 و5 مايو 2027",""],["النهائي","يُحدد موعده لاحقًا",""]];
+var $=function(i){return document.getElementById(i)};
+function dd(x){var a=new Date(x.ts),n=new Date();a.setHours(0,0,0,0);n.setHours(0,0,0,0);return Math.round((a-n)/864e5)}
+function rel(x){if(!x.ts)return '';var k=dd(x),t=k<0?'انتهت':k==0?'اليوم':k==1?'غدًا':k==2?'بعد يومين':k<=10?'بعد '+k+' أيام':k<=30?'بعد '+k+' يومًا':'';return t?'<br><b class="rl">'+t+'</b>':''}
+function row(x){return '<div class="m'+(x.ts&&dd(x)<0?' past':'')+'"><div class="mt"><span class="mc">'+(x.a=="الهلال"?x.b:x.a).replace(/^ال/,"")[0]+'</span><div><div class="t">'+x.a+' × '+x.b+'</div><div class="s">'+(x.v?x.c+' · '+x.v:x.c)+'</div></div></div>'+(x.v?'<span class="c">'+x.c+'</span>':'')+'<div class="d">'+x.lab+(x.tm?'<br>'+x.tm:'')+rel(x)+'</div></div>'}
+function cal(x){if(!x.ts)return '';var s=new Date(x.ts),e=new Date(s.getTime()+72e5),f=function(d){return d.toISOString().replace(/[-:]|\.\d{3}/g,'')};return '<a class="c" style="text-decoration:none" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text='+encodeURIComponent(x.a+' × '+x.b)+'&amp;dates='+f(s)+'/'+f(e)+'&amp;details='+encodeURIComponent(x.c)+'&amp;location='+encodeURIComponent(x.v)+'">＋ تقويم</a>'}
+var IC='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>',BI='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17V11a6 6 0 0112 0v6l2 2H4zM10 21h4"/></svg>';
+function ld(k){try{return JSON.parse(localStorage.getItem(k))||[]}catch(e){return []}}
+function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var rem=ld("zr"),nt=ld("zn"),DL=null;
+if(window.claude&&claude.use)claude.use("downloads").then(function(d){DL=d}).catch(function(){});
+function toast(t){var e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(function(){e.classList.remove("on")},7000)}
+function esc(t){return String(t).replace(/[\\;,]/g,'\\$&')}
+function ics(list){var z=function(d){return d.toISOString().replace(/[-:]|\.\d{3}/g,'')},o=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Alzaeem//AR','CALSCALE:GREGORIAN','X-WR-CALNAME:مباريات الهلال'];
+list.forEach(function(x){var s=new Date(x.ts),e=new Date(s.getTime()+72e5),t=x.a+' × '+x.b;
+o.push('BEGIN:VEVENT','UID:hilal-'+z(s)+'@alzaeem','DTSTAMP:'+z(new Date()),'DTSTART:'+z(s),'DTEND:'+z(e),'SUMMARY:'+esc(t),'DESCRIPTION:'+esc(x.c),'LOCATION:'+esc(x.v||''),
+'BEGIN:VALARM','TRIGGER:-PT1H','ACTION:DISPLAY','DESCRIPTION:'+esc(t+' بعد ساعة'),'END:VALARM',
+'BEGIN:VALARM','TRIGGER:-PT15M','ACTION:DISPLAY','DESCRIPTION:'+esc(t+' بعد 15 دقيقة'),'END:VALARM','END:VEVENT')});
+o.push('END:VCALENDAR');return o.join('\r\n')}
+function gurl(x){var s=new Date(x.ts),e=new Date(s.getTime()+72e5),f=function(d){return d.toISOString().replace(/[-:]|\.\d{3}/g,'')};return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(x.a+' × '+x.b)+'&dates='+f(s)+'/'+f(e)+'&details='+encodeURIComponent(x.c)+'&location='+encodeURIComponent(x.v||'')}
+function save(name,list){if(!DL){if(list.length==1){window.open(gurl(list[0]),'_blank','noopener')}else toast('حفظ الملفات غير متاح هنا، أضف كل مباراة من زرها.');return}
+DL.save({filename:name,data:ics(list)}).then(function(){toast('تم حفظ الملف. افتحه ليُضاف للتقويم مع التنبيهات.')}).catch(function(e){if(!e||e.code!='declined')toast('تعذر حفظ الملف. افتح التطبيق في المتصفح وجرّب مرة ثانية.')})}
+function paintFx(){$("fx").innerHTML=FX.map(function(x,i){var on=rem.indexOf(x.ts)>=0;
+return '<div class="fxw">'+row(x)+(x.ts&&dd(x)>=0?'<div class="acts"><button class="bt" data-a="c" data-i="'+i+'">'+IC+' أضف للتقويم</button><button class="bt'+(on?' on':'')+'" data-a="b" data-i="'+i+'" aria-pressed="'+on+'">'+BI+(on?' التنبيه مفعّل':' نبّهني')+'</button></div>':'')+'</div>'}).join("")}
+function bell(i){var x=FX[i],j=rem.indexOf(x.ts);
+if(j>=0){rem.splice(j,1);sv("zr",rem);paintFx();toast('أُلغي التنبيه');return}
+rem.push(x.ts);sv("zr",rem);paintFx();chk();var P=window.Notification;
+var ok=function(g){toast(g?'فُعّل التنبيه: قبل ساعة وقبل 15 دقيقة من المباراة (والصفحة مفتوحة).':'التنبيه يظهر داخل الصفحة فقط. للتنبيه المضمون أضف المباراة للتقويم.')};
+if(P&&P.permission=='default'){try{P.requestPermission().then(function(r){ok(r=='granted')}).catch(function(){ok(false)})}catch(e){ok(false)}}else ok(!!P&&P.permission=='granted')}
+function notify(t,b){toast(t+': '+b);try{if(window.Notification&&Notification.permission=='granted')new Notification(t,{body:b,tag:t+b})}catch(e){}}
+function chk(){var n=Date.now();FX.forEach(function(x){if(!x.ts||rem.indexOf(x.ts)<0)return;var ms=new Date(x.ts)-n;if(ms<=0)return;
+var l=ms<=9e5?'m':ms<=36e5?'h':null;if(!l||nt.indexOf(x.ts+l)>=0)return;nt.push(x.ts+'h');if(l=='m')nt.push(x.ts+'m');sv("zn",nt);
+notify(x.a+' × '+x.b,'تبدأ '+(l=='h'?'خلال ساعة':'خلال 15 دقيقة')+' · '+x.tm)})}
+$("fx").onclick=function(e){var b=e.target.closest('[data-a]');if(!b)return;var i=+b.dataset.i;if(b.dataset.a=='c')save('hilal-'+FX[i].ts.slice(0,10)+'.ics',[FX[i]]);else bell(i)};
+$("all").onclick=function(){var l=FX.filter(function(x){return x.ts&&dd(x)>=0});if(!l.length){toast('لا توجد مباريات قادمة بموعد مؤكد.');return}save('hilal-matches.ics',l)};
+paintFx();chk();setInterval(chk,3e4);
+var H=LG[0],N=LG[1],hp=AC.filter(function(r){return r[0]=='الهلال'})[0][1],gd=(H[5]-H[6])-(N[5]-N[6]);
+$("ins").innerHTML=mr('سجل الهلال في روشن',H[2]+' فوز · '+H[3]+' تعادل · '+H[4]+' خسارة')+mr('الفارق عن النصر',(H[7]==N[7]?'متساويان بالنقاط':(H[7]-N[7])+' نقطة')+' · فارق الأهداف أفضل بـ'+gd)+mr('مباريات الدوري المتبقية',(34-H[1])+' مباراة')+mr('الهلال في آسيا','يتقدم بـ'+(hp-AC[7][1])+' نقاط على المركز الثامن (التأهل المباشر)')+mr('الانضباط','الأقل إنذارات بين أندية الدوري (19)');
+$("sR").textContent=LG.findIndex(function(r){return r[0]=="الهلال"})+1;$("sP").textContent=H[7];$("sA").textContent=AC.findIndex(function(r){return r[0]=="الهلال"})+1;$("tv").innerHTML=mr('دوري روشن وكأس الملك','منصة وقنوات ثمانية')+mr('دوري أبطال آسيا للنخبة','beIN Sports وقنوات الكأس');
+var R=document.documentElement,TM=document.querySelector('meta[name=theme-color]');
+function ap(c){R.dataset.theme=c;TM.content=c=='dark'?'#050b1f':'#eef2ff';try{localStorage.setItem("zt",c)}catch(e){}}
+try{var sv=localStorage.getItem("zt");if(sv)ap(sv)}catch(e){}
+$("th").onclick=function(){ap((R.dataset.theme||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'))=='dark'?'light':'dark')};
+$("last").innerHTML=LAST.map(function(r){var g=r[2].split("-").map(Number),a=r[0]=="الهلال"?g[0]:g[1],b=r[0]=="الهلال"?g[1]:g[0],o=a>b?["ف","w"]:a<b?["خ","l"]:["ت","d"];return '<div class="m"><div class="mt"><span class="mc o '+o[1]+'">'+o[0]+'</span><div><div class="t">'+r[0]+' × '+r[1]+'</div><div class="s">'+r[3]+'</div></div></div><div class="res">'+r[2]+'</div></div>'}).join("");
+$("sc").innerHTML=SC.map(function(r){return '<div class="m"><div class="t">'+r[0]+'</div><div class="d">'+r[1]+'</div></div>'}).join("");
+var nx=null;
+function p(n){return String(n).padStart(2,"0")}
+function paint(){nx=FX.filter(function(f){return f.ts&&new Date(f.ts).getTime()+72e5>Date.now()})[0]||null;
+if(!nx){$("hTag").textContent="الموسم الحالي";$("hA").textContent="الهلال";$("hB").textContent="";$("hAc").textContent="ه";$("hAc").className="cr me";$("hBc").textContent="";$("hInfo").textContent="لا توجد مباريات بموعد مؤكد حاليًا";$("hTv").textContent="";return}
+$("hTag").textContent="المباراة القادمة · "+nx.c;$("hA").textContent=nx.a;$("hB").textContent=nx.b;
+$("hAc").textContent=nx.a.replace(/^ال/,"")[0];$("hBc").textContent=nx.b.replace(/^ال/,"")[0];
+$("hAc").className="cr"+(nx.a=="الهلال"?" me":"");$("hBc").className="cr"+(nx.b=="الهلال"?" me":"");
+$("hInfo").textContent=nx.lab+" · "+nx.tm+" بتوقيت الرياض";$("hTv").textContent=(nx.v?nx.v+" · ":"")+"تشاهدها: "+(/آسيا/.test(nx.c)?"beIN Sports وقنوات الكأس":"منصة وقنوات ثمانية")}
+function tick(){if(!nx)return;var ms=new Date(nx.ts)-Date.now();if(ms<=-72e5){paint();return}
+var x=Math.max(0,ms)/1000|0;
+$("d").textContent=p(x/86400|0);$("h").textContent=p(x%86400/3600|0);$("mi").textContent=p(x%3600/60|0);$("s").textContent=p(x%60);
+if(ms<=0)$("hTag").textContent="جارية الآن · "+nx.c}
+function bar(l,a,b){var m=Math.max(a,b,1);return '<div class="rb"><b>'+a+'</b><div class="rt h"><i style="width:'+a/m*100+'%"></i></div><span>'+l+'</span><div class="rt"><i class="o" style="width:'+b/m*100+'%"></i></div><b>'+b+'</b></div>'}
+var pj=function(r){return Math.round(r[7]/r[1]*34)};
+$("rc").innerHTML='<div class="m rc"><div class="rh"><b>'+H[0]+'</b><b>'+N[0]+'</b></div>'+bar('نقاط',H[7],N[7])+bar('فوز',H[2],N[2])+bar('أهداف له',H[5],N[5])+bar('أهداف عليه',H[6],N[6])+bar('توقع النهاية',pj(H),pj(N))+'</div><p class="note">توقع النهاية تقدير بسيط: معدل النقاط الحالي × 34 مباراة، وليس تنبؤًا رسميًا. في «أهداف عليه» الأقل أفضل.</p>';
+$("nm").innerHTML=[[(H[5]/H[1]).toFixed(1),'هدف/مباراة'],[(H[6]/H[1]).toFixed(1),'يستقبل/مباراة'],[Math.round(H[2]/H[1]*100)+'%','نسبة الفوز'],[(H[7]/H[1]).toFixed(2),'نقطة/مباراة']].map(function(r){return '<div class="stat"><b>'+r[0]+'</b><small>'+r[1]+'</small></div>'}).join("");
+var PK="zp",pp={};try{pp=JSON.parse(localStorage.getItem(PK))||{}}catch(e){}
+function pred(){var e=$("pr");if(!nx){e.innerHTML='<p class="note">لا توجد مباراة قادمة بموعد مؤكد.</p>';return}
+var v=pp[nx.ts]||[0,0],lock=new Date(nx.ts)<=Date.now(),dis=lock?' disabled':'';
+var side=function(n,i){return '<div class="pl"><div class="t">'+n+'</div><div class="sp"><button class="bt" data-d="-1" data-s="'+i+'" aria-label="إنقاص"'+dis+'>−</button><b>'+v[i]+'</b><button class="bt" data-d="1" data-s="'+i+'" aria-label="زيادة"'+dis+'>+</button></div></div>'};
+e.innerHTML='<div class="m pd">'+side(nx.a,0)+side(nx.b,1)+'<div class="pf"><span>'+(lock?'أُغلق التوقع مع انطلاق المباراة':'توقعك: '+nx.a+' '+v[0]+' – '+v[1]+' '+nx.b)+'</span><button class="bt" id="psh">شارك توقعك</button></div></div>'}
+$("pr").onclick=function(ev){var b=ev.target.closest("button");if(!b||b.disabled||!nx)return;var v=(pp[nx.ts]||[0,0]).slice();
+if(b.id=="psh"){var t="توقعي: "+nx.a+" "+v[0]+" – "+v[1]+" "+nx.b+" #الهلال";
+if(navigator.share){navigator.share({text:t}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){toast("تم نسخ توقعك")}).catch(function(){toast(t)})}else toast(t);return}
+var i=+b.dataset.s,d=b.dataset.d;v[i]=Math.max(0,Math.min(9,v[i]+ +d));pp[nx.ts]=v;try{localStorage.setItem(PK,JSON.stringify(pp))}catch(e){}
+pred();var q=$("pr").querySelector('[data-s="'+i+'"][data-d="'+d+'"]');if(q)q.focus()};
+var _p=paint;paint=function(){_p();pred()};
+paint();tick();setInterval(tick,1000);document.addEventListener("visibilitychange",tick);
+$("t0").innerHTML='<div class="tw"><table class="lg"><tr><th>#</th><th style="text-align:right">الفريق</th><th>لعب</th><th>ف</th><th>ت</th><th>خ</th><th>فارق</th><th>نقاط</th></tr>'+
+LG.map(function(r,i){return '<tr class="'+(r[0]=="الهلال"?'me ':'')+(i>=LG.length-3?'r':'')+'"><td>'+(i+1)+'</td><td class="n">'+r[0]+'</td><td>'+r[1]+'</td><td>'+r[2]+'</td><td>'+r[3]+'</td><td>'+r[4]+'</td><td dir="ltr">'+(r[5]-r[6]>0?'+':'')+(r[5]-r[6])+'</td><td><b>'+r[7]+'</b></td></tr>'}).join("")+'</table></div><p class="note">بعد الجولة 15 · الهلال لديه مباراة مؤجلة أقل من النصر · الخط الأحمر: مراكز الهبوط.</p>';
+$("t1").innerHTML='<div class="tw"><table><tr><th>#</th><th style="text-align:right">الفريق (القسم الغربي)</th><th>نقاط</th></tr>'+
+AC.map(function(r,i){return '<tr class="'+(r[0]=="الهلال"?'me ':'')+(i<8?'q':'')+'"><td>'+(i+1)+'</td><td class="n">'+r[0]+'</td><td><b>'+r[1]+'</b></td></tr>'}).join("")+'</table></div><p class="note">بعد 6 جولات من 8 · الخط الذهبي: الثمانية الأوائل المتأهلون إلى دور الـ16.</p>';
+$("t2").innerHTML='<div class="steps">'+CUP.map(function(c){return '<div class="st '+c[2]+'"><span class="dot"></span><div><div class="t">'+c[0]+'</div><div class="s" style="color:var(--mut);font-size:12px">'+c[1]+'</div></div></div>'}).join("")+'</div><p class="note">الهلال حامل لقب النسخة الماضية.</p>';
+var SC2={0:[["إيفان توني","الأهلي",19],["كريستيانو رونالدو","النصر",11],["أولي واتكينز","الهلال",10],["يوسف النصيري","الاتحاد",10],["جوليان دومينغيز","الخلود",10]],
+1:[["برينس أمبيم","شنغهاي بورت",8],["جوليان كينونيس","القادسية",7],["أولي واتكينز","الهلال",5],["حسين رحيمي","العين",5],["برايان بيريا","كونج آن هانوي",5],["نيكولاس خيمينيز","الوصل",4],["مهدي طارمي","الوصل",4],["جواو فيليكس","النصر",4],["فراس البريكان","الأهلي",4],["بغداد بونجاح","الشمال",4],["ياسر أساني","الاستقلال",4],["ماركوس جيليرمي","جوهور",4],["راكوتوهاريمالالا","راتشابوري",4],["ألكسندر تشافريتش","كاشيما",4],["بيتر وود","نيوكاسل جيتس",4]],
+2:[["روبن نيفيز","الهلال",2]]};
+function tbl(rows){return '<div class="tw"><table><tr><th>#</th><th style="text-align:right">اللاعب</th><th style="text-align:right">الفريق</th><th>أهداف</th></tr>'+rows.map(function(r,i){return '<tr'+(r[1]=="الهلال"?' class="me"':'')+'><td>'+(i+1)+'</td><td class="n">'+r[0]+'</td><td class="n">'+r[1]+'</td><td><b>'+r[2]+'</b></td></tr>'}).join("")+'</table></div>'}
+$("s0").innerHTML=tbl(SC2[0])+'<p class="note">بعد الجولة 15 · جواو فيليكس يتصدر التمريرات الحاسمة.</p>';
+$("s1").innerHTML=tbl(SC2[1])+'<p class="note">دوري أبطال آسيا للنخبة 2026-27 · حتى 8 ديسمبر، أبرز 15 لاعبًا.</p>';
+$("s2").innerHTML=tbl(SC2[2])+'<p class="note">كأس الملك 2026-27: لم أجد جدول هدافين رسميًا حتى الآن، وهذا هدفا نيفيز في دور الـ32 أمام الرائد.</p>';
+$("s3").innerHTML='<div class="list">'+[["أولي واتكينز","روشن 10 · آسيا 5"],["روبن نيفيز","آسيا 2 · كأس الملك 2"],["سالم الدوسري","آسيا 1"],["غابرييل مارتينيلي","آسيا 1"],["ميلينكوفيتش سافيتش","آسيا 1"]].map(function(r){return '<div class="m"><div class="t">'+r[0]+'</div><div class="d">'+r[1]+'</div></div>'}).join("")+'</div><p class="note">الأهداف المعروفة من الجداول المنشورة، وقد لا تشمل كل لاعبي الهلال في روشن.</p>';
+function mr(a,b){return '<div class="m"><div class="t">'+a+'</div><div class="d">'+b+'</div></div>'}
+var dl=Math.max(0,Math.ceil((new Date("2027-01-03T00:00:00+03:00")-Date.now())/864e5));
+$("c0").innerHTML='<div class="hero" style="padding:18px 14px"><span class="tag">سوق الانتقالات الشتوي</span><div class="team" style="font-size:22px">3 – 31 يناير 2027</div><div class="info" style="margin:8px 0 0">'+(dl>0?'يفتح بعد '+dl+' يومًا':'السوق مفتوح')+' · حسب لجنة الاحتراف في اتحاد القدم</div></div>'+
+'<h2>خطة الهلال المتوقعة</h2><div class="list">'+mr('الأجانب الثمانية','تقارير: لا رحيل لأي منهم في يناير')+mr('أولويات التدعيم','قلب الدفاع والهجوم، محليًا أو بلاعب من فئة المواليد')+mr('محمد قادر ميتي','دراسة إعارته لاكتساب الخبرة')+mr('سايمون بوابري','وضعه قيد التقييم وقد يرحل مع عرض مغرٍ')+mr('الأجانب مستقبلًا','قرار رفع العدد إلى 16 لاعبًا قريب التطبيق')+mr('ملفات العقود','تقارير عن مستقبل إنزاغي وكوليبالي وتجديد ناصر الدوسري')+'</div><p class="note">هذه تقارير صحفية (365Scores وغيرها) وليست قرارات رسمية، وتتغير باستمرار. لا توجد صفقة مؤكدة جديدة حتى 15 ديسمبر.</p>'+
+'<h2>آخر نافذة شتوية (يناير 2026)</h2><div class="list">'+mr('محمد قادر ميتي · من رين','30 مليون يورو')+mr('مراد هوساوي · من الخليج','8.3 مليون يورو')+mr('سلطان مندش · من التعاون','15 مليون ريال')+mr('جواو كانسيلو · من برشلونة','إعارة 4 ملايين يورو')+mr('ريان الدوسري · من الخليج','انتقال')+mr('كريم بنزيمة · من الاتحاد','انضم في تلك النافذة')+mr('كايو → كورينثيانز','إعارة')+mr('محمد القحطاني → التعاون','إعارة')+mr('عبدالإله المالكي → الدرعية','انتقال حر')+'</div><p class="note">المصادر: فوتموب والجزيرة. للاطلاع على الوضع الحالي للاعب بنزيمة وغيره راجع حسابات النادي.</p>';
+$("c1").innerHTML='<h2>بطاقة النادي</h2><div class="list">'+mr('المدرب','سيموني إنزاغي')+mr('القائد','سالم الدوسري')+mr('الملعب','المملكة أرينا · 26 ألف متفرج')+mr('التأسيس','1957')+mr('الموسم الماضي','وصيف روشن بـ84 نقطة دون خسارة')+mr('كأس الملك','حامل اللقب')+mr('آسيا للنخبة','خرج من دور الـ16 الموسم الماضي')+'</div>'+
+'<h2>أبرز عناصر الموسم</h2><div class="list">'+mr('أولي واتكينز · مهاجم','10 أهداف في روشن و5 في آسيا')+mr('روبن نيفيز · وسط','هدفان في آسيا وهدفان في الكأس')+mr('جابرييل مارتينيلي · جناح','هدف في آسيا')+mr('ميلينكوفيتش سافيتش · وسط','هدف في آسيا')+mr('سالم الدوسري · جناح','هدف في آسيا')+mr('كاليدو كوليبالي · مدافع','ضمن الأجانب الثمانية')+'</div><p class="note">لم أجد تقرير غيابات رسميًا قبل مباراة أبها؛ يُعلن عادةً قبل المباراة بيوم عبر النادي.</p>';
+var SQ=[['حراس المرمى',[['ياسين بونو',37],['محمد العويس',33],['ريان الدوسري',35],['محمد الربيعي',17]]],['الدفاع',[['خاليدو كوليبالي',3],['ثيو هيرنانديز',19],['حسان تمبكتي',87],['علي لاجامي',78],['متعب الحربي',24],['محمد الصرنوخ',73],['يوسف أكتشيشيك',4],['سعد المطيري',44],['مشعل الداود',55],['حمد اليامي',0]]],['الوسط',[['روبن نيفيز',8],['ميلينكوفيتش سافيتش',22],['محمد كنو',28],['ناصر الدوسري',6],['سالم الدوسري',29],['مراد الهوساوي',18],['محمد محزري',2],['نواف الحبشي',77],['عبدالله العنزي',93],['صهيب الزيد',96]]],['الهجوم',[['أولي واتكينز',11],['غابرييل مارتينيلي',7],['كريسينسيو سامرفيل',38],['محمد قادر ميتي',75],['سلطان مندش',27],['سايمون بوابري',70],['صبري دهال',72]]]];
+var INJ=['سايمون بوابري','كريسينسيو سامرفيل','محمد محزري'];
+$('c2').innerHTML=SQ.map(function(g){return '<h2>'+g[0]+'</h2><div class="list">'+g[1].map(function(p){return mr(p[0]+(INJ.indexOf(p[0])>-1?' 🩹':''),p[1]?'#'+p[1]:'')}).join('')+'</div>'}).join('')+'<p class="note">🩹 = مصاب حسب آخر بيان رسمي. القائمة من مصادر صحفية وقد لا تشمل لاعبي الفئات السنية أو آخر التغييرات.</p>';
+$('c3').innerHTML='<h2>المصابون</h2><div class="list">'+mr('سايمون بوابري','عضلة خلفية (درجة ثانية) · 6–8 أسابيع منذ أوائل نوفمبر')+mr('كريسينسيو سامرفيل','عضلة خلفية · 2–3 أسابيع منذ 28 نوفمبر · قد يعود أمام الرياض 21 ديسمبر')+mr('محمد محزري','شد عضلي بالفخذ الأيسر · فحوصات إضافية (منتصف نوفمبر)')+'</div><p class="note">آخر بيانات طبية رسمية وجدتها. وحسب طبيب النادي في 15 نوفمبر تعافى نيفيز ومارتينيلي واليامي وسالم الدوسري. يُعلن النادي الغيابات عادة قبل المباراة بيوم.</p><h2>الإنذارات · روشن 2026-27</h2><div class="list">'+mr('روبن نيفيز','4 · أُوقف مباراة الاتفاق')+mr('حسان تمبكتي','2')+mr('محمد كنو','2')+mr('كريسينسيو سامرفيل','2')+mr('صبري دهال','1')+'</div><p class="note">إجمالي إنذارات الهلال 19، وهو الأقل بين أندية الدوري. لا بطاقات حمراء ظاهرة في الإحصاءات المنشورة. الإيقاف التلقائي عند 4 إنذارات، ولم أجد لاعبًا هلاليًا على بعد إنذار واحد حسب آخر إحصاءات، والأقرب تمبكتي وكنو وسامرفيل بإنذارين.</p>';
+function tabs(id,pre,n){var bs=document.querySelectorAll("#"+id+" button");$(id).setAttribute("role","tablist");
+bs.forEach(function(b){b.setAttribute("role","tab");b.setAttribute("aria-selected",b.classList.contains("on"));
+b.onclick=function(){bs.forEach(function(x){x.classList.toggle("on",x===b);x.setAttribute("aria-selected",x===b)});
+for(var i=0;i<n;i++)$(pre+i).hidden=(i!=b.dataset.t)}})}
+tabs("seg3","c",4);tabs("seg2","s",4);tabs("seg","t",3);
+var NM=["home","matches","table","news","scorers","club"];
+function show(v){document.querySelectorAll("nav button").forEach(function(x){var on=x.dataset.v==v;x.classList.toggle("on",on);on?x.setAttribute("aria-current","page"):x.removeAttribute("aria-current")});
+for(var i=0;i<6;i++)$("v"+i).classList.toggle("on",i==v);window.scrollTo(0,0)}
+document.querySelectorAll("nav button").forEach(function(b){b.onclick=function(){var n=NM[b.dataset.v];if(location.hash=="#"+n)show(b.dataset.v);else location.hash=n}});
+function fromHash(){var i=NM.indexOf(location.hash.slice(1));show(i<0?0:i)}
+addEventListener("hashchange",fromHash);fromHash();
+})();
+</script>
+</body>
+</html>
